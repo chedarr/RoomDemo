@@ -8,7 +8,7 @@ import androidx.room.PrimaryKey
 class Product {
 
     @PrimaryKey(autoGenerate = true) //первичный ключ, генерация автоматом
-    @ColumnInfo(name = "productId") //имя столбца
+    @ColumnInfo(name = "productId") //присваивание имя столбца
     var id: Int = 0
 
     @ColumnInfo(name = "productName")
@@ -18,7 +18,7 @@ class Product {
     constructor()
 
     constructor(productname: String, quantity: Int){
-        this.productName = productName
+        this.productName = productname
         this.quantity = quantity
     }
 }
